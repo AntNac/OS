@@ -1,0 +1,23 @@
+﻿  Building 'kbfiltr' with toolset 'WindowsKernelModeDriver10.0' and the 'Windows Driver' target platform.
+  Stamping x64\Debug\kbfiltr.inf
+  Stamping [Version] section with DriverVer=01/06/2026,20.50.8.888
+  kbfiltr.c
+  kbfiltr.vcxproj -> C:\Users\anton\Desktop\filtr\Windows-driver-samples\input\kbfiltr\sys\x64\Debug\kbfiltr.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\anton\Desktop\filtr\Windows-driver-samples\input\kbfiltr\sys\x64\Debug\kbfiltr.sys
+  
+  Driver is 'Windows Driver'.
+  .........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\Users\anton\Desktop\filtr\Windows-driver-samples\input\kbfiltr\sys\x64\Debug\kbfiltr\kmdfsamples.cat
+  Done Adding Additional Store
+  Successfully signed: x64\Debug\kbfiltr\kmdfsamples.cat
+  

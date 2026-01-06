@@ -1,0 +1,3 @@
+﻿  Building 'kbftest' with toolset 'WindowsApplicationForDrivers10.0' and the 'Desktop' target platform.
+  kbftest.c
+  kbftest.vcxproj -> C:\Users\anton\Desktop\filtr\Windows-driver-samples\input\kbfiltr\exe\x64\Debug\kbftest.exe
